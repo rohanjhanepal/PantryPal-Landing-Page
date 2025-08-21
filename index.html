@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PantryPal - Share More, Waste Less</title>
+    <!-- Use Tailwind CSS for rapid styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-slate-100 antialiased">
+    <div class="min-h-screen flex flex-col items-center justify-center p-4 sm:p-8">
+
+        <!-- Main Hero Section -->
+        <section class="text-center max-w-4xl mx-auto mb-16">
+            <!-- Main Headline -->
+            <h1 class="text-3xl sm:text-5xl md:text-6xl font-extrabold mb-4 text-emerald-400">
+                Share More, Waste Less.
+            </h1>
+            <!-- Supporting Headline -->
+            <h2 class="text-lg sm:text-xl md:text-2xl font-medium mb-8 text-slate-300">
+                The app that helps you share surplus food and pantry items with your neighbours, saving money and the planet.
+            </h2>
+            <!-- Hero Shot Image -->
+            <div class="relative w-full h-auto max-w-xl mx-auto mb-8 rounded-2xl overflow-hidden shadow-2xl transform transition-transform duration-500 hover:scale-105">
+                <!-- Image of a person sharing a food item with a neighbor -->
+                <img src="https://plus.unsplash.com/premium_photo-1663126491340-e96b3b7205b6?q=80&w=1172&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Two neighbors smiling while exchanging food items, representing the community aspect of PantryPal." class="w-full h-auto">
+            </div>
+            <!-- Benefit Summary / Elevator Pitch -->
+            <p class="text-base sm:text-lg md:text-xl text-slate-200 mb-8 max-w-2xl mx-auto">
+                PantryPal is a mobile app designed to connect households with surplus food to neighbours who can use it. It helps you reduce food waste and save money by giving items a second life before they expire.
+            </p>
+            <!-- Call to Action (CTA) Button -->
+            <a href="#" class="inline-block px-8 py-4 text-lg sm:text-xl font-bold rounded-full bg-emerald-500 text-slate-900 shadow-lg transform transition-transform duration-300 hover:scale-110 hover:bg-emerald-400 focus:outline-none focus:ring-4 focus:ring-emerald-300">
+                Download the App and Start Sharing Today!
+            </a>
+        </section>
+
+        <!-- Benefits Section -->
+        <section id="benefits" class="w-full max-w-5xl mx-auto py-16">
+            <h2 class="text-center text-3xl sm:text-4xl md:text-5xl font-extrabold mb-12 text-emerald-400">
+                Why PantryPal?
+            </h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+                <!-- Benefit 1: Save Money -->
+                <div class="bg-slate-800 p-6 rounded-2xl shadow-lg transition-transform duration-300 hover:scale-105">
+                    <div class="text-4xl mb-4">💰</div>
+                    <h3 class="text-xl font-bold mb-2">Save Money</h3>
+                    <p class="text-slate-400">Avoid the annual loss of over $2,000 per household due to food waste.</p>
+                </div>
+                <!-- Benefit 2: Help the Environment -->
+                <div class="bg-slate-800 p-6 rounded-2xl shadow-lg transition-transform duration-300 hover:scale-105">
+                    <div class="text-4xl mb-4">♻️</div>
+                    <h3 class="text-xl font-bold mb-2">Help the Environment</h3>
+                    <p class="text-slate-400">Reduce the 7.6 million tonnes of food wasted in Australia each year.</p>
+                </div>
+                <!-- Benefit 3: Simple & Easy to Use -->
+                <div class="bg-slate-800 p-6 rounded-2xl shadow-lg transition-transform duration-300 hover:scale-105">
+                    <div class="text-4xl mb-4">✨</div>
+                    <h3 class="text-xl font-bold mb-2">Simple & Easy to Use</h3>
+                    <p class="text-slate-400">Quickly post or claim items with just a few taps.</p>
+                </div>
+                <!-- Benefit 4: Build Community -->
+                <div class="bg-slate-800 p-6 rounded-2xl shadow-lg transition-transform duration-300 hover:scale-105">
+                    <div class="text-4xl mb-4">❤️</div>
+                    <h3 class="text-xl font-bold mb-2">Build Community</h3>
+                    <p class="text-slate-400">Create a local, trust-based network to share resources and connect with neighbours.</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Features Section -->
+        <section id="features" class="w-full max-w-5xl mx-auto py-16">
+            <h2 class="text-center text-3xl sm:text-4xl md:text-5xl font-extrabold mb-12 text-emerald-400">
+                Key Features
+            </h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-slate-800 p-6 rounded-2xl shadow-lg flex flex-col items-center text-center transition-transform duration-300 hover:scale-105">
+                    <svg class="w-12 h-12 mb-4 text-emerald-400" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M10 2a6 6 0 00-6 6v3.586l-.707.707A1 1 0 004 14h12a1 1 0 00.707-1.707L16 11.586V8a6 6 0 00-6-6zM10 18a3 3 0 01-3-3h6a3 3 0 01-3 3z"></path></svg>
+                    <h3 class="text-xl font-bold mb-2">Get Notified</h3>
+                    <p class="text-slate-400">Receive alerts when items are available nearby.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="bg-slate-800 p-6 rounded-2xl shadow-lg flex flex-col items-center text-center transition-transform duration-300 hover:scale-105">
+                    <svg class="w-12 h-12 mb-4 text-emerald-400" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M18 10c0 3.866-3.582 7-8 7a8.841 8.841 0 01-4.083-.984 12.871 12.871 0 00-.547.733 3 3 0 01-3.468 1.056 3.013 3.013 0 01-1.282-1.282 3.012 3.012 0 011.056-3.468 12.871 12.871 0 00.733-.547A8.841 8.841 0 012 10c0-4.418 3.582-8 8-8s8 3.582 8 8zM7 9a1 1 0 100 2h6a1 1 0 100-2H7z" clip-rule="evenodd"></path></svg>
+                    <h3 class="text-xl font-bold mb-2">Chat with Users</h3>
+                    <p class="text-slate-400">Easily coordinate pick-ups through an in-app chat.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="bg-slate-800 p-6 rounded-2xl shadow-lg flex flex-col items-center text-center transition-transform duration-300 hover:scale-105">
+                    <svg class="w-12 h-12 mb-4 text-emerald-400" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M4 17.258A2.992 2.992 0 012 14.5c0-.85.297-1.636.786-2.263L7.544 5.2a1 1 0 011.75 1.058l-2.61 4.35a.5.5 0 00.419.789h5.132a.5.5 0 00.419-.789L10.706 6.25a1 1 0 011.75-1.058l4.758 7.042A2.99 2.99 0 0118 14.5c0 1.657-1.343 3-3 3H4z"></path></svg>
+                    <h3 class="text-xl font-bold mb-2">Reserve Items</h3>
+                    <p class="text-slate-400">Claim items you want before someone else does.</p>
+                </div>
+                <!-- Feature 4 -->
+                <div class="bg-slate-800 p-6 rounded-2xl shadow-lg flex flex-col items-center text-center transition-transform duration-300 hover:scale-105">
+                    <svg class="w-12 h-12 mb-4 text-emerald-400" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                    <h3 class="text-xl font-bold mb-2">Track Progress</h3>
+                    <p class="text-slate-400">See how much food you've saved and your environmental impact.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Social Proof Section -->
+        <section id="social-proof" class="w-full max-w-5xl mx-auto py-16">
+            <h2 class="text-center text-3xl sm:text-4xl md:text-5xl font-extrabold mb-12 text-emerald-400">
+                What Our Users Say
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-slate-800 p-6 rounded-2xl shadow-lg flex flex-col justify-between transition-transform duration-300 hover:scale-105">
+                    <p class="text-slate-300 italic mb-4">"PantryPal has made a huge difference! I've saved so much money by getting free items from my neighbours and I feel great knowing I'm helping the environment."</p>
+                    <div class="font-bold text-emerald-400">- Emily, a student</div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="bg-slate-800 p-6 rounded-2xl shadow-lg flex flex-col justify-between transition-transform duration-300 hover:scale-105">
+                    <p class="text-slate-300 italic mb-4">"As a family, we were always throwing out food. Now, with PantryPal, we can easily share our extras and connect with others in our area. It's a win-win!"</p>
+                    <div class="font-bold text-emerald-400">- The Patel Family, a local family</div>
+                </div>
+                <!-- Testimonial 3 -->
+                <div class="bg-slate-800 p-6 rounded-2xl shadow-lg flex flex-col justify-between transition-transform duration-300 hover:scale-105">
+                    <p class="text-slate-300 italic mb-4">"I run a small bakery and PantryPal is a game-changer. We can list our leftover bread at the end of the day and know it's not going to waste."</p>
+                    <div class="font-bold text-emerald-400">- Mark, Small Business Owner</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA section -->
+        <section class="text-center w-full max-w-4xl mx-auto py-16">
+            <h2 class="text-2xl sm:text-3xl font-bold mb-4">Ready to start saving and sharing?</h2>
+            <a href="#" class="inline-block px-8 py-4 text-lg sm:text-xl font-bold rounded-full bg-emerald-500 text-slate-900 shadow-lg transform transition-transform duration-300 hover:scale-110 hover:bg-emerald-400 focus:outline-none focus:ring-4 focus:ring-emerald-300">
+                Download PantryPal Now
+            </a>
+        </section>
+
+    </div>
+</body>
+</html>
